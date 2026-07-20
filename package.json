@@ -1,0 +1,12 @@
+{
+  "name": "madrasati-islamic-grade-12-rebuilt",
+  "private": true,
+  "version": "4.0.0",
+  "type": "module",
+  "scripts": {
+    "generate:data": "node scripts/generate-questions.mjs",
+    "lint": "node --check assets/js/app.js && node --check assets/js/questions.js && node --check scripts/generate-questions.mjs && node --check scripts/verify.mjs && node --check scripts/smoke-ui.mjs && node --check scripts/build.mjs && node scripts/verify.mjs && node scripts/smoke-ui.mjs",
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev-server.mjs"
+  }
+}

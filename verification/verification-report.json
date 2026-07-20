@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "title": "التربية الإسلامية للصف السادس الإعدادي",
+  "questionGroups": 109,
+  "interactiveParts": 191,
+  "selectableSections": 6,
+  "sourcePagesAudited": 35,
+  "sectionCounts": {
+    "tilawa": 24,
+    "unit01_lesson01": 26,
+    "unit01_lesson02": 10,
+    "unit01_lesson03": 14,
+    "unit01_lesson04": 18,
+    "unit01_lesson05": 17
+  },
+  "typeCounts": {
+    "tajweed": 24,
+    "written": 153,
+    "memorization": 11,
+    "vocabulary": 3
+  },
+  "sacredBlockOccurrences": {
+    "quran": 142,
+    "hadith": 33
+  },
+  "tajweedAnswerRows": 148,
+  "vocabularyRows": 9,
+  "vocabularyRowsWithExamReferences": 6,
+  "independentQuestionVariantParts": 103,
+  "checks": {
+    "independentNumberingPerSection": true,
+    "independentRevealPerPart": true,
+    "questionVariantsHaveIndependentInputsAndReveal": true,
+    "questionCompletionRequiresAllParts": true,
+    "tajweedStudentTableStartsWithOneRow": true,
+    "tajweedAddRowDoesNotRevealAnswerCount": true,
+    "vocabularyStudentAndCorrectAnswersShownTogetherAfterReveal": true,
+    "vocabularyRowExamYearsVisibleBeforeReveal": true,
+    "quranAndHadithUseAmiriBold": true,
+    "explanatoryTextUsesCairo": true,
+    "sourceMetadataHiddenFromUI": true,
+    "localStorageKey": "madrasati_islamic_grade12_v2",
+    "sourceFilesShippedToDist": false,
+    "exactLegacyPurplePalette": true,
+    "independentFormulationsDisplayedDirectly": true,
+    "examYearsVisibleInQuestionContent": true,
+    "unitOneHadithNoticeBeforeAnswers": true,
+    "cleanSourceCrossCheck": "PASS"
+  },
+  "failures": []
+}

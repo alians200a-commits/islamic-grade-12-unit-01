@@ -1,0 +1,35 @@
+{
+  "files": [
+    {
+      "file": "01.pdf",
+      "pages": 11
+    },
+    {
+      "file": "02.pdf",
+      "pages": 7
+    },
+    {
+      "file": "03.pdf",
+      "pages": 3
+    },
+    {
+      "file": "04.pdf",
+      "pages": 4
+    },
+    {
+      "file": "05.pdf",
+      "pages": 5
+    },
+    {
+      "file": "06.pdf",
+      "pages": 5
+    }
+  ],
+  "totalPages": 35,
+  "questionGroups": 109,
+  "interactiveParts": 191,
+  "sourceFilenameMapping": {
+    "01(3).pdf": "01.pdf"
+  },
+  "independentQuestionVariantParts": 103
+}
